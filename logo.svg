@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#200c48"/><stop offset=".6" stop-color="#0f0626"/><stop offset="1" stop-color="#070314"/>
+    </linearGradient>
+    <linearGradient id="paddle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#23e5ff"/><stop offset=".5" stop-color="#d6fdff"/><stop offset="1" stop-color="#23e5ff"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="35%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#ffe14a"/><stop offset="1" stop-color="#ff8a3c"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="384" height="384" rx="92" fill="url(#bg)" stroke="#ff2e88" stroke-width="4"/>
+  <g opacity=".35" stroke="#ffffff" stroke-width="1">
+    <path d="M60 254 H340 M80 272 H320 M100 288 H300"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="69" y="66" width="58" height="32" rx="8" fill="#ff2e88"/>
+    <rect x="137" y="66" width="58" height="32" rx="8" fill="#ffe14a"/>
+    <rect x="205" y="66" width="58" height="32" rx="8" fill="#23e5ff"/>
+    <rect x="273" y="66" width="58" height="32" rx="8" fill="#8dff5a"/>
+    <rect x="69" y="108" width="58" height="32" rx="8" fill="#ff8a3c"/>
+    <rect x="137" y="108" width="58" height="32" rx="8" fill="#c86bff"/>
+    <rect x="205" y="108" width="58" height="32" rx="8" fill="#ff2e88"/>
+    <rect x="273" y="108" width="58" height="32" rx="8" fill="#ffe14a"/>
+    <rect x="69" y="150" width="58" height="32" rx="8" fill="#23e5ff"/>
+    <rect x="137" y="150" width="58" height="32" rx="8" fill="#8dff5a"/>
+    <rect x="205" y="150" width="58" height="32" rx="8" fill="#ff8a3c"/>
+    <rect x="273" y="150" width="58" height="32" rx="8" fill="#c86bff"/>
+  </g>
+  <g filter="url(#glow)">
+    <path d="M250 250 L216 262 L196 282" fill="none" stroke="#23e5ff" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+    <circle cx="252" cy="246" r="15" fill="url(#ball)"/>
+    <rect x="112" y="300" width="176" height="18" rx="9" fill="url(#paddle)"/>
+  </g>
+  <rect x="8" y="8" width="384" height="384" rx="92" fill="none" stroke="#23e5ff" stroke-width="2" opacity=".35"/>
+  <text x="200" y="356" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="44" font-weight="900" letter-spacing="5" fill="#ffffff">NEON</text>
+  <text x="202" y="386" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="21" font-weight="900" letter-spacing="5" fill="#23e5ff">BREAKOUT</text>
+</svg>
